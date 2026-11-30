@@ -1,0 +1,24 @@
+{
+  "id": "frlg_move_anims",
+  "name": "FRLG Modern Move Animations",
+  "version": "0.5.0",
+  "api": 2,
+  "entry": "main.lua",
+  "profile": "content",
+  "category": "BATTLE",
+  "games": [
+    "firered",
+    "leafgreen"
+  ],
+  "game_version": ">=0.4.0 <2.0.0",
+  "priority": 50,
+  "dependencies": [],
+  "optional_dependencies": [
+    "1025dex"
+  ],
+  "conflicts": [],
+  "permissions": [
+    "engine_internals"
+  ],
+  "description": "Real battle animations for moves added after Gen 3 (with 1025Dex), converted from pokeemerald-expansion's animation scripts and played by the game's own animation engine. Moves that need effects the engine lacks keep the generic hit."
+}
